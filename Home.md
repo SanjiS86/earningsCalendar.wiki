@@ -10,7 +10,7 @@ Instructions:
 2. Download [the Files](https://github.com/SanjiS86/earningsCalendar) to an empty folder.
 3. Open earnings calendar.xcodeproj file.
 4. Locate EarningsViewModel.swift file
-5. Find URL "https://financialmodelingprep.com/api/v3/earning_calendar?from=\(fromDateString)&to=\(toDateString)&apikey= input your API key")
+5. In the code find the URL `"https://financialmodelingprep.com/api/v3/earning_calendar?from=\(fromDateString)&to=\(toDateString)&apikey= input your API key")`
 6. Input your API key where it says "input your API key". Read the step #7 to get your API key. 
 7. To get your API key visit [Financial Modeling Prep Website](https://site.financialmodelingprep.com/), register and get your custom API key.
 8. After pasting your key to the Step #6 Press cmnd + B on your keyboard

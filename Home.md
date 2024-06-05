@@ -1,10 +1,12 @@
 Welcome to the earningsCalendar wiki!
 
-Corporate earnings calendar building instructions. 
-
 Dear investors, you can build your own earnings calendar app to track company corporate earnings on the go. 
 
-Instructions: 
+**Why you need to track this data? **
+
+It is important to track corporate earnings because if a company posts earnings higher than analysts expected, this may result in improved investment analysts' valuations and increased investor confidence. Good corporate earnings can boost investor confidence and support stock upside movement in the mid-term.
+
+**Corporate earnings calendar building instructions: **
 
 1. Download [Xcode](https://apps.apple.com/kz/app/xcode/id497799835?mt=12) from AppStore. 
 2. Download [the Files](https://github.com/SanjiS86/earningsCalendar) to an empty folder.
